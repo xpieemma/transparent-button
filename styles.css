@@ -1,0 +1,47 @@
+body {
+       background:
+       linear-gradient(to top right, rgb(68, 82, 99), rgb(75, 59, 133));
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.transparent-button {
+    /* Button base styles */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 12px; /* iOS style rounded corners */
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    
+    /* Transparent background using rgba */
+    background: rgba(255, 255, 255, 0.15); /* White with 15% opacity */
+    
+    /* The key to the "frosted" effect */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* For WebKit browsers */
+    
+    /* White light partial shadow/highlight effect */
+    box-shadow: 
+        /* Subtle white highlight on top left */
+        inset 1px 1px 5px rgba(255, 255, 255, 0.4),
+        /* Main subtle outer shadow for depth */
+        0 4px 15px rgba(0, 0, 0, 0.2); 
+    
+    /* Optional: Add a subtle white border for definition */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    
+    /* Smooth transitions for hover effects */
+    transition: all 0.3s ease;
+}
+
+.transparent-button:hover {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 
+        inset 1px 1px 8px rgba(255, 255, 255, 0.6),
+        0 6px 20px rgba(0, 0, 0, 0.3);
+}
